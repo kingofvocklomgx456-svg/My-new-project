@@ -1,2 +1,2 @@
-for i in a range(10000) 
-print(F**K ISRAEL & EXTRIMISTS) 
+for i in range(10000):
+    print("F**K ISRAEL & EXTRIMISTS")
